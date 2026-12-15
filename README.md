@@ -7,7 +7,7 @@
 需要 Python 3.10+；WAV 导出另需 `ffmpeg`。
 
 ```bash
-pip install "xinliqiu-sdk[all] @ git+https://github.com/kiyoakii/xinliqiu-sdk.git@v0.2.1#subdirectory=python"
+pip install "xinliqiu-sdk[all] @ git+https://github.com/Shadow10010/xinliqiu-sdk/releases"
 xinliqiu --version
 
 xinliqiu scan
